@@ -1,0 +1,45 @@
+{
+  "imager": {
+    "latest_version": "1.9.6",
+    "url": "https://www.raspberrypi.com/software/",
+    "devices": [
+      {
+        "name": "Raspberry Pi 5",
+        "tags": [
+          "pi5-64bit"
+        ],
+        "default": true,
+        "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_5.png",
+        "description": "Raspberry Pi 5, 500 / 500+, and Compute Module 5",
+        "matching_type": "exclusive"
+      },
+      {
+        "name": "Raspberry Pi 4",
+        "tags": [
+          "pi4-64bit"
+        ],
+        "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_4.png",
+        "description": "Raspberry Pi 4 Model B, 400, and Compute Module 4 / 4S",
+        "matching_type": "inclusive"
+      }
+    ]
+  },
+  "os_list": [
+    {
+      "name": "Raspberry Pi OS Lite (Legacy Bullseye, 64-bit)",
+      "description": "Official Bullseye Lite (2023-05-03)",
+      "icon": "https://www.raspberrypi.com/app/uploads/2018/03/RPi-Logo-Reg-SCREEN.png",
+      "url": "https://downloads.raspberrypi.com/raspios_lite_arm64/images/raspios_lite_arm64-2023-05-03/2023-05-03-raspios-bullseye-arm64-lite.img.xz",
+      "extract_size": 0,
+      "image_download_size": 322000000,
+      "release_date": "2023-05-03",
+      "sha256": "bf982e56b0374712d93e185780d121e3f5c3d5e33052a95f72f9aed468d58fa7",
+      "init_format": "systemd",
+      "devices": [
+        "pi5-64bit",
+        "pi4-64bit",
+        "pi3-64bit"
+      ]
+    }
+  ]
+}
